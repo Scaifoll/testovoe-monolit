@@ -1,0 +1,141 @@
+{
+  "regions": [
+    {
+      "id": "spb",
+      "code": "SPB",
+      "name": "Санкт-Петербург"
+    },
+    {
+      "id": "msk",
+      "code": "MSK",
+      "name": "Москва"
+    },
+    {
+      "id": "krd",
+      "code": "KRD",
+      "name": "Краснодар"
+    }
+  ],
+  "materials": [
+    {
+      "id": "insulation-rockwool-scandic-50",
+      "name": "Утеплитель Роквул Скандик 50 мм",
+      "category": "Утеплитель",
+      "prices": {
+        "spb": 1075,
+        "msk": 1100,
+        "krd": 950
+      }
+    },
+    {
+      "id": "insulation-knauf-50",
+      "name": "Утеплитель Кнауф ТеплоКНАУФ 50 мм",
+      "category": "Утеплитель",
+      "prices": {
+        "spb": 860,
+        "msk": 900,
+        "krd": 1300
+      }
+    },
+    {
+      "id": "aerated-sc-d400",
+      "name": "Газобетон СК D400 100х250х625 мм",
+      "category": "Газобетон",
+      "prices": {
+        "spb": 450,
+        "msk": 430,
+        "krd": 420
+      }
+    },
+    {
+      "id": "aerated-lsr-d400",
+      "name": "Газобетон ЛСР D400 100х250х625 мм",
+      "category": "Газобетон",
+      "prices": {
+        "spb": 580,
+        "msk": 550,
+        "krd": 580
+      }
+    },
+    {
+      "id": "cement-eurocement-m500",
+      "name": "Цемент Евроцемент М500 50 кг",
+      "category": "Цемент",
+      "prices": {
+        "spb": 620,
+        "msk": 590,
+        "krd": 560
+      }
+    },
+    {
+      "id": "cement-holcim-m500",
+      "name": "Цемент Holcim М500 50 кг",
+      "category": "Цемент",
+      "prices": {
+        "spb": 680,
+        "msk": 640,
+        "krd": 600
+      }
+    },
+    {
+      "id": "drywall-knauf-gkl",
+      "name": "Гипсокартон Кнауф ГКЛ 2500х1200х12.5 мм",
+      "category": "Гипсокартон",
+      "prices": {
+        "spb": 520,
+        "msk": 500,
+        "krd": 470
+      }
+    },
+    {
+      "id": "drywall-gyproc-gkl",
+      "name": "Гипсокартон Gyproc ГКЛ 2500х1200х12.5 мм",
+      "category": "Гипсокартон",
+      "prices": {
+        "spb": 490,
+        "msk": 510,
+        "krd": 460
+      }
+    },
+    {
+      "id": "brick-porotherm-44",
+      "name": "Керамический блок Porotherm 44",
+      "category": "Кирпич и блоки",
+      "prices": {
+        "spb": 235,
+        "msk": 250,
+        "krd": 220
+      }
+    },
+    {
+      "id": "brick-lsr-red",
+      "name": "Кирпич рядовой ЛСР красный М150",
+      "category": "Кирпич и блоки",
+      "prices": {
+        "spb": 31,
+        "msk": 34,
+        "krd": 29
+      }
+    },
+    {
+      "id": "profile-knauf-60x27",
+      "name": "Профиль потолочный Кнауф ПП 60х27 3 м",
+      "category": "Профиль",
+      "prices": {
+        "spb": 210,
+        "msk": 205,
+        "krd": 195
+      }
+    },
+    {
+      "id": "profile-gyproc-60x27",
+      "name": "Профиль потолочный Gyproc ПП 60х27 3 м",
+      "category": "Профиль",
+      "prices": {
+        "spb": 195,
+        "msk": 215,
+        "krd": 185
+      }
+    }
+  ]
+}

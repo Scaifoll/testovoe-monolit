@@ -1,0 +1,4 @@
+node_modules/
+orders/
+npm-debug.log*
+.DS_Store
