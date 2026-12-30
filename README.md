@@ -1,4 +1,10 @@
-# Тестовое задание Монолит: материалы CLI
+# Materials CLI
+
+[![Checks](https://github.com/Scaifoll/testovoe-monolit/actions/workflows/check.yml/badge.svg)](https://github.com/Scaifoll/testovoe-monolit/actions/workflows/check.yml)
+
+A regional pricing exercise in Node.js. Decline an order to see a cheaper product in the same category or a 5% discount on the lowest-priced option.
+
+[Catalog lookup](src/catalog.js) · [Offer logic](src/order.js) · [Tests](test)
 
 Консольное приложение на Node.js для формирования заявки на строительные материалы с учетом региона, категории товара и логики удержания клиента.
 
